@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lista de Super-Heróis</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Super-Heróis</h1>
+    <div class="controls">
+      <label for="search" class="sr-only">Pesquisar por nome</label>
+      <input id="search" type="search" placeholder="Pesquisar por nome...">
+      <button id="reload">Recarregar</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="heroes" class="grid"></section>
+  <div id="loading" class="loading">Carregando...</div>
+  </main>
+
+  <footer class="footer">Feito para a atividade - consumir API de super-heróis</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
